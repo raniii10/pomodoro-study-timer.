@@ -26,7 +26,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown('<div class="main-title">🍅 Pomodoro Study Timer</div>', unsafe_allow_html=True)
+st.markdown('<div class="main-title">⏰ Pomodoro Study Timer</div>', unsafe_allow_html=True)
 st.markdown('<div class="subtitle">Belajar lebih fokus, istirahat lebih teratur.</div>', unsafe_allow_html=True)
 
 DURATIONS = {
