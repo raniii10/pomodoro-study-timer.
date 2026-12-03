@@ -4,7 +4,7 @@ from streamlit_autorefresh import st_autorefresh
 
 st.set_page_config(
     page_title="Pomodoro Study Timer",
-    page_icon="🍅",
+    page_icon="⏰",
     layout="centered",
 )
 
